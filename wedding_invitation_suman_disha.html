@@ -6,15 +6,26 @@
   <title>শুভ বিবাহ | সুমন ও দিশা — Suman &amp; Disha Wedding Invitation</title>
 
   <!-- Standard SEO & Mobile Browser Theme Color -->
-  <meta name="description" content="আগামী ২৯শে জানুয়ারী ২০২৭ শুভবিবাহ এবং ৩১শে জানুয়ারী ২০২৭ প্রীতিভোজ ও ফুলশয্যা অনুষ্ঠানে আপনার সাদর আমন্ত্রণ। স্থান: কৈকালা স্টেশন রোড, হরিপাল, হুগলী।" />
-  <meta name="theme-color" content="#042F28" />
+  <meta name="description" content="সপরিবারে সাদর আমন্ত্রণ — ১৪ই মাঘ, ১৪৩৩ (২৯শে জানুয়ারী, ২০২৭) শুভবিবাহ এবং ১৬ই মাঘ, ১৪৩৩ (৩১শে জানুয়ারী, ২০২৭) প্রীতিভোজ ও ফুলশয্যা। স্থান: কৈকালা স্টেশন রোড, হরিপাল, হুগলী।" />
+  <meta name="theme-color" content="#042F2E" />
+
+  <!-- Immediately Disable Browser Scroll Restoration & Pin to Top (0, 0) Before Paint -->
+  <script>
+    if ('scrollRestoration' in history) {
+      history.scrollRestoration = 'manual';
+    }
+    if (window.location.hash) {
+      history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+    window.scrollTo(0, 0);
+  </script>
 
   <!-- Open Graph / WhatsApp / Facebook / Telegram Link Preview Meta Tags -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="বিয়ের চিঠি — সুমন ও দিশা" />
   <meta property="og:locale" content="bn_IN" />
   <meta property="og:title" content="শুভ বিবাহ ও প্রীতিভোজ | সুমন ও দিশা (Suman & Disha)" />
-  <meta property="og:description" content="আগামী ২৯শে জানুয়ারী ২০২৭ শুভবিবাহ এবং ৩১শে জানুয়ারী ২০২৭ প্রীতিভোজ ও ফুলশয্যা অনুষ্ঠানে আপনার সাদর আমন্ত্রণ। স্থান: কৈকালা স্টেশন রোড, হরিপাল, হুগলী।" />
+  <meta property="og:description" content="সপরিবারে সাদর আমন্ত্রণ — ১৪ই মাঘ, ১৪৩৩ (২৯শে জানুয়ারী, ২০২৭) শুভবিবাহ এবং ১৬ই মাঘ, ১৪৩৩ (৩১শে জানুয়ারী, ২০২৭) প্রীতিভোজ ও ফুলশয্যা। স্থান: কৈকালা স্টেশন রোড, হরিপাল, হুগলী।" />
   <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/preview.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -23,7 +34,7 @@
   <!-- Twitter / X Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="শুভ বিবাহ ও প্রীতিভোজ | সুমন ও দিশা (Suman & Disha)" />
-  <meta name="twitter:description" content="আগামী ২৯শে জানুয়ারী ২০২৭ শুভবিবাহ এবং ৩১শে জানুয়ারী ২০২৭ প্রীতিভোজ ও ফুলশয্যা অনুষ্ঠানে আপনার সাদর আমন্ত্রণ। স্থান: কৈকালা স্টেশন রোড, হরিপাল, হুগলী।" />
+  <meta name="twitter:description" content="সপরিবারে সাদর আমন্ত্রণ — ১৪ই মাঘ, ১৪৩৩ (২৯শে জানুয়ারী, ২০২৭) শুভবিবাহ এবং ১৬ই মাঘ, ১৪৩৩ (৩১শে জানুয়ারী, ২০২৭) প্রীতিভোজ ও ফুলশয্যা। স্থান: কৈকালা স্টেশন রোড, হরিপাল, হুগলী।" />
   <meta name="twitter:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/preview.jpg" />
 
   <!-- Tailwind CSS -->
@@ -39,12 +50,11 @@
       theme: {
         extend: {
           colors: {
-            peacockDark: '#041613',
-            peacockDeep: '#051F1B',
-            peacockRich: '#0B3831',
-            peacockMid: '#104940',
-            altaCrimson: '#8C111E',
-            altaBright: '#A61B29',
+            peacockDark: '#042F2E',
+            peacockRich: '#063B36',
+            peacockMid: '#0A4F48',
+            altaCrimson: '#7F0917',
+            altaBright: '#991B1B',
             antiqueGold: '#D4AF37',
             goldBright: '#FDE68A',
             marigold: '#F59E0B',
@@ -90,23 +100,23 @@
       width: 8px;
     }
     ::-webkit-scrollbar-track {
-      background: #041613;
+      background: #042F2E;
     }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, #D4AF37, #A61B29);
+      background: linear-gradient(180deg, #D4AF37, #991B1B);
       border-radius: 9999px;
     }
 
-    /* Rich Peacock Emerald & Midnight Teal Background with Visible Golden Benarasi Brocade & Festive Halos */
+    /* Rich Peacock Emerald & Midnight Teal Background with Golden Benarasi Brocade Pattern */
     .bg-royal-brocade {
-      background-color: #051F1B;
+      background-color: #042F2E;
       background-image:
         radial-gradient(circle at 50% 6%, rgba(245, 158, 11, 0.22) 0%, transparent 42%),
-        radial-gradient(circle at 18% 35%, rgba(166, 27, 41, 0.24) 0%, transparent 45%),
+        radial-gradient(circle at 18% 35%, rgba(153, 27, 27, 0.26) 0%, transparent 45%),
         radial-gradient(circle at 82% 62%, rgba(212, 175, 55, 0.16) 0%, transparent 45%),
-        radial-gradient(circle at 50% 92%, rgba(140, 17, 30, 0.3) 0%, transparent 50%),
+        radial-gradient(circle at 50% 92%, rgba(127, 9, 23, 0.32) 0%, transparent 50%),
         url("data:image/svg+xml,%3Csvg width='84' height='84' viewBox='0 0 84 84' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-opacity='0.14' stroke-width='0.9'%3E%3Cpath d='M42 4 L80 42 L42 80 L4 42 Z'/%3E%3Cpath d='M42 16 L68 42 L42 68 L16 42 Z' stroke-opacity='0.18'/%3E%3Ccircle cx='42' cy='42' r='9' stroke='%23FDE68A' stroke-opacity='0.18'/%3E%3Cpath d='M42 26 C46 34, 46 34, 42 42 C38 34, 38 34, 42 26 Z' fill='%23D4AF37' fill-opacity='0.09'/%3E%3Cpath d='M42 58 C46 50, 46 50, 42 42 C38 50, 38 50, 42 58 Z' fill='%23D4AF37' fill-opacity='0.09'/%3E%3Cpath d='M26 42 C34 46, 34 46, 42 42 C34 38, 34 38, 26 42 Z' fill='%23D4AF37' fill-opacity='0.09'/%3E%3Cpath d='M58 42 C50 46, 50 46, 42 42 C50 38, 50 38, 58 42 Z' fill='%23D4AF37' fill-opacity='0.09'/%3E%3Ccircle cx='42' cy='42' r='2.2' fill='%23FDE68A' fill-opacity='0.28'/%3E%3C/g%3E%3C/svg%3E"),
-        linear-gradient(180deg, #051F1B 0%, #0B3831 48%, #041613 100%);
+        linear-gradient(180deg, #042F2E 0%, #063B36 48%, #032221 100%);
     }
 
     /* Vertical Benarasi Zari Side Trim Borders (Desktop) */
@@ -115,24 +125,24 @@
         180deg,
         rgba(212, 175, 55, 0.55) 0px,
         rgba(212, 175, 55, 0.55) 6px,
-        rgba(140, 17, 30, 0.85) 6px,
-        rgba(140, 17, 30, 0.85) 14px,
+        rgba(127, 9, 23, 0.88) 6px,
+        rgba(127, 9, 23, 0.88) 14px,
         rgba(253, 230, 138, 0.65) 14px,
         rgba(253, 230, 138, 0.65) 18px,
-        rgba(11, 56, 49, 0.9) 18px,
-        rgba(11, 56, 49, 0.9) 24px
+        rgba(6, 59, 54, 0.92) 18px,
+        rgba(6, 59, 54, 0.92) 24px
       );
     }
 
     /* Warm Aged Gold-Parchment Reading Card with Thick Benarasi Zari Double Borders */
     .benarasi-parchment-card {
       background:
-        url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%238C111E' stroke-opacity='0.05' stroke-width='1'%3E%3Ccircle cx='60' cy='60' r='36'/%3E%3Ccircle cx='60' cy='60' r='22' stroke-dasharray='3 3'/%3E%3Cpath d='M60 18 L72 60 L60 102 L48 60 Z'/%3E%3Cpath d='M18 60 L60 48 L102 60 L60 72 Z'/%3E%3C/g%3E%3C/svg%3E"),
+        url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%237F0917' stroke-opacity='0.05' stroke-width='1'%3E%3Ccircle cx='60' cy='60' r='36'/%3E%3Ccircle cx='60' cy='60' r='22' stroke-dasharray='3 3'/%3E%3Cpath d='M60 18 L72 60 L60 102 L48 60 Z'/%3E%3Cpath d='M18 60 L60 48 L102 60 L60 72 Z'/%3E%3C/g%3E%3C/svg%3E"),
         linear-gradient(150deg, #FCF4E1 0%, #FAF0D7 52%, #F1DDB8 100%);
       box-shadow:
         0 24px 55px rgba(0, 0, 0, 0.65),
         0 0 0 2px #D4AF37,
-        inset 0 0 0 3px #8C111E,
+        inset 0 0 0 3px #7F0917,
         inset 0 0 0 6px #FAF0D7,
         inset 0 0 0 8px #D4AF37;
     }
@@ -141,23 +151,23 @@
     .jewel-velvet-panel {
       background:
         radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.16) 0%, transparent 55%),
-        linear-gradient(155deg, #0D423A 0%, #072823 55%, #1A0A0E 100%);
+        linear-gradient(155deg, #07443E 0%, #042F2E 55%, #1A080C 100%);
       box-shadow:
         0 24px 60px rgba(0, 0, 0, 0.72),
         0 0 0 2px #D4AF37,
-        inset 0 0 0 4px #06211D,
+        inset 0 0 0 4px #042423,
         inset 0 0 0 5.5px rgba(253, 230, 138, 0.55);
     }
 
-    /* Rich Crimson-Gold Royal Panel */
+    /* Rich Alta-Sindoor Crimson Royal Panel */
     .crimson-velvet-panel {
       background:
-        radial-gradient(circle at 50% 0%, rgba(253, 230, 138, 0.15) 0%, transparent 55%),
-        linear-gradient(155deg, #9E1422 0%, #730D17 55%, #3E060C 100%);
+        radial-gradient(circle at 50% 0%, rgba(253, 230, 138, 0.16) 0%, transparent 55%),
+        linear-gradient(155deg, #991B1B 0%, #7F0917 55%, #42050C 100%);
       box-shadow:
         0 24px 60px rgba(0, 0, 0, 0.72),
         0 0 0 2px #D4AF37,
-        inset 0 0 0 4px #520911,
+        inset 0 0 0 4px #540610,
         inset 0 0 0 5.5px rgba(253, 230, 138, 0.55);
     }
 
@@ -182,12 +192,12 @@
       height: 8px;
       background: repeating-linear-gradient(
         90deg,
-        #8C111E 0px,
-        #8C111E 12px,
+        #7F0917 0px,
+        #7F0917 12px,
         #D4AF37 12px,
         #D4AF37 16px,
-        #0B3831 16px,
-        #0B3831 24px,
+        #063B36 16px,
+        #063B36 24px,
         #FDE68A 24px,
         #FDE68A 28px
       );
@@ -329,23 +339,23 @@
   <!-- =====================================================================
        1. OPENING ROYAL CURTAIN COVER (BIYER CHITHI)
   ===================================================================== -->
-  <div id="royal-curtain" class="fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-b from-[#041815] via-[#0B3831] to-[#2B060B] p-4 overflow-y-auto">
+  <div id="royal-curtain" class="fixed inset-0 z-50 flex items-center justify-center bg-gradient-to-b from-[#042F2E] via-[#063B36] to-[#3B060D] p-4 overflow-y-auto">
     <!-- Hanging Golden Marigold Strings at Top Corners -->
     <svg class="fixed top-0 left-0 w-36 sm:w-52 h-40 pointer-events-none opacity-85" viewBox="0 0 200 160" fill="none">
       <line x1="26" y1="0" x2="26" y2="128" stroke="#F59E0B" stroke-width="8" stroke-dasharray="9 5" stroke-linecap="round"/>
-      <circle cx="26" cy="136" r="7" fill="#A61B29" stroke="#FDE68A" stroke-width="1.5"/>
+      <circle cx="26" cy="136" r="7" fill="#991B1B" stroke="#FDE68A" stroke-width="1.5"/>
       <line x1="56" y1="0" x2="56" y2="96" stroke="#FDE68A" stroke-width="5" stroke-dasharray="6 4" stroke-linecap="round"/>
       <circle cx="56" cy="103" r="5.5" fill="#EA580C"/>
       <line x1="86" y1="0" x2="86" y2="66" stroke="#F59E0B" stroke-width="6" stroke-dasharray="7 5" stroke-linecap="round"/>
-      <circle cx="86" cy="72" r="5" fill="#A61B29"/>
+      <circle cx="86" cy="72" r="5" fill="#991B1B"/>
     </svg>
     <svg class="fixed top-0 right-0 w-36 sm:w-52 h-40 pointer-events-none opacity-85 -scale-x-100" viewBox="0 0 200 160" fill="none">
       <line x1="26" y1="0" x2="26" y2="128" stroke="#F59E0B" stroke-width="8" stroke-dasharray="9 5" stroke-linecap="round"/>
-      <circle cx="26" cy="136" r="7" fill="#A61B29" stroke="#FDE68A" stroke-width="1.5"/>
+      <circle cx="26" cy="136" r="7" fill="#991B1B" stroke="#FDE68A" stroke-width="1.5"/>
       <line x1="56" y1="0" x2="56" y2="96" stroke="#FDE68A" stroke-width="5" stroke-dasharray="6 4" stroke-linecap="round"/>
       <circle cx="56" cy="103" r="5.5" fill="#EA580C"/>
       <line x1="86" y1="0" x2="86" y2="66" stroke="#F59E0B" stroke-width="6" stroke-dasharray="7 5" stroke-linecap="round"/>
-      <circle cx="86" cy="72" r="5" fill="#A61B29"/>
+      <circle cx="86" cy="72" r="5" fill="#991B1B"/>
     </svg>
 
     <!-- Large Slowly Rotating Golden Alpona Mandala -->
@@ -370,6 +380,12 @@
 
     <!-- Ornate Bengali Temple Arch (খিলান) Cover Card -->
     <div class="relative max-w-md w-full temple-arch crimson-velvet-panel p-6 sm:p-8 pt-10 text-center">
+      <!-- Golden Corner Flourishes -->
+      <div class="absolute top-6 left-4 w-6 h-6 border-t-2 border-l-2 border-goldBright/75 rounded-tl-lg pointer-events-none"></div>
+      <div class="absolute top-6 right-4 w-6 h-6 border-t-2 border-r-2 border-goldBright/75 rounded-tr-lg pointer-events-none"></div>
+      <div class="absolute bottom-3 left-3 w-7 h-7 border-b-2 border-l-2 border-goldBright/85 rounded-bl-xl pointer-events-none"></div>
+      <div class="absolute bottom-3 right-3 w-7 h-7 border-b-2 border-r-2 border-goldBright/85 rounded-br-xl pointer-events-none"></div>
+
       <!-- Sacred Invocation -->
       <p class="text-goldBright text-sm sm:text-base tracking-wide font-bold mb-0.5">
         ॥ শ্রীশ্রীপ্রজাপতয়ে নমঃ ॥
@@ -378,11 +394,11 @@
         Om Sri Sri Prajapataye Namah
       </p>
 
-      <!-- Custom Detailed SVG Mangal Ghat (Brass Pot, Coconut, Mango Leaves, Sindoor Swastika & Glow) -->
+      <!-- Custom Detailed SVG Mangal Ghat (Brass Pot, Coconut, Mango Leaves, Red Swastika) -->
       <div class="flex justify-center my-3 animate-float">
         <svg class="w-28 h-28 sm:w-32 sm:h-32" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
           <circle cx="70" cy="70" r="64" stroke="#D4AF37" stroke-width="1.3" stroke-dasharray="4 3"/>
-          <circle cx="70" cy="70" r="56" fill="#0B3831" stroke="#FDE68A" stroke-width="1.6"/>
+          <circle cx="70" cy="70" r="56" fill="#063B36" stroke="#FDE68A" stroke-width="1.6"/>
           <!-- Mango Leaves (Aam Pata) -->
           <path d="M70 46 C52 24, 34 32, 46 52 Z" fill="#15803D" stroke="#86EFAC" stroke-width="1"/>
           <path d="M70 46 C88 24, 106 32, 94 52 Z" fill="#15803D" stroke="#86EFAC" stroke-width="1"/>
@@ -393,8 +409,8 @@
           <path d="M64 34 C68 38, 72 38, 76 34" stroke="#5C3310" stroke-width="1.2" stroke-linecap="round"/>
           <!-- Brass Mangal Ghat -->
           <path d="M53 54 H87 L83 62 C96 72, 96 98, 82 108 H58 C44 98, 44 72, 57 62 L53 54 Z" fill="url(#coverGhatGrad)" stroke="#FDE68A" stroke-width="1.5"/>
-          <!-- Sindoor Swastika -->
-          <g stroke="#FFFDF8" stroke-width="2.2" stroke-linecap="round">
+          <!-- Red Sindoor Swastika -->
+          <g stroke="#991B1B" stroke-width="2.4" stroke-linecap="round">
             <path d="M70 72 V92"/>
             <path d="M60 82 H80"/>
             <path d="M70 72 H78"/>
@@ -402,10 +418,10 @@
             <path d="M60 82 V74"/>
             <path d="M80 82 V90"/>
           </g>
-          <circle cx="64" cy="76" r="1.3" fill="#FDE68A"/>
-          <circle cx="76" cy="76" r="1.3" fill="#FDE68A"/>
-          <circle cx="64" cy="88" r="1.3" fill="#FDE68A"/>
-          <circle cx="76" cy="88" r="1.3" fill="#FDE68A"/>
+          <circle cx="64" cy="76" r="1.4" fill="#991B1B"/>
+          <circle cx="76" cy="76" r="1.4" fill="#991B1B"/>
+          <circle cx="64" cy="88" r="1.4" fill="#991B1B"/>
+          <circle cx="76" cy="88" r="1.4" fill="#991B1B"/>
           <defs>
             <linearGradient id="coverGhatGrad" x1="44" y1="54" x2="96" y2="108" gradientUnits="userSpaceOnUse">
               <stop offset="0%" stop-color="#FDE68A"/>
@@ -464,15 +480,15 @@
   <audio id="bgAudio" src="https://raw.githubusercontent.com/denrejoysuriya-afk/Song/main/E_Bhabe_Golpo_Hok_Bibaho_Diaries.mp3" preload="auto" crossorigin="anonymous"></audio>
 
   <!-- =====================================================================
-       COMPACT COLLAPSIBLE FLOATING MUSIC PILL (EXPANDS ONCE TOUCHED)
+       COMPACT COLLAPSIBLE FLOATING VINYL MUSIC PLAYER (EXPANDS ONCE TOUCHED)
   ===================================================================== -->
   <div id="music-pill-wrapper" class="fixed bottom-4 right-4 sm:bottom-5 sm:right-6 z-30 pointer-events-auto">
-    <!-- Collapsed State: Sleek 52x52 Circular Vinyl Record Player Button -->
-    <button id="music-pill-collapsed" title="সঙ্গীত নিয়ন্ত্রণ খুলুন / Open Music Controls" aria-label="Open Music Controls" class="w-[52px] h-[52px] rounded-full bg-gradient-to-br from-peacockRich via-peacockDark to-[#1C0408] border-2 border-antiqueGold text-goldBright shadow-[0_10px_28px_rgba(0,0,0,0.85)] flex items-center justify-center hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer relative">
+    <!-- Collapsed State: Sleek 48x48 Circular Vinyl Record Player Button -->
+    <button id="music-pill-collapsed" title="সঙ্গীত নিয়ন্ত্রণ খুলুন / Open Music Controls" aria-label="Open Music Controls" class="w-12 h-12 rounded-full bg-gradient-to-br from-peacockRich via-peacockDark to-[#1C0408] border-2 border-antiqueGold text-goldBright shadow-[0_10px_28px_rgba(0,0,0,0.85)] flex items-center justify-center hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer relative">
       <span id="pill-pulse-ring" class="hidden absolute inset-0 rounded-full border-2 border-yellow-300/75 animate-ping pointer-events-none"></span>
 
       <!-- Detailed SVG Vinyl Disk & Pivoting Tonearm Needle -->
-      <svg class="w-11 h-11 overflow-visible" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <svg class="w-10 h-10 overflow-visible" viewBox="0 0 54 54" fill="none" xmlns="http://www.w3.org/2000/svg">
         <!-- Rotating Vinyl Record Disk -->
         <g id="vinyl-disk-svg">
           <circle cx="25" cy="28" r="21" fill="#121417" stroke="#D4AF37" stroke-width="1.3"/>
@@ -482,16 +498,16 @@
           <path d="M12.5 16.5 A17 17 0 0 1 26 11" stroke="#FDE68A" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
           <path d="M37.5 39.5 A17 17 0 0 1 24 45" stroke="#FDE68A" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
           <path d="M16 19.5 A12.5 12.5 0 0 1 25.5 15.5" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
-          <circle cx="25" cy="28" r="7.5" fill="#A61B29" stroke="#FDE68A" stroke-width="1.2"/>
+          <circle cx="25" cy="28" r="7.5" fill="#991B1B" stroke="#FDE68A" stroke-width="1.2"/>
           <circle cx="25" cy="28" r="4.8" stroke="#F59E0B" stroke-width="0.6" stroke-dasharray="2 1.5"/>
-          <circle cx="25" cy="28" r="2" fill="#FFFDF8" stroke="#041613" stroke-width="0.6"/>
+          <circle cx="25" cy="28" r="2" fill="#FFFDF8" stroke="#042F2E" stroke-width="0.6"/>
         </g>
 
         <!-- Golden Tonearm Pivot & Needle -->
         <g id="vinyl-tonearm">
           <circle cx="45" cy="9" r="3.4" fill="#D4AF37" stroke="#FFFDF8" stroke-width="0.9"/>
           <path d="M45 9 L41 21 L35.5 26.5" stroke="#FDE68A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="33" y="25" width="4.2" height="2.6" rx="0.8" transform="rotate(-42 33 25)" fill="#A61B29" stroke="#FDE68A" stroke-width="0.6"/>
+          <rect x="33" y="25" width="4.2" height="2.6" rx="0.8" transform="rotate(-42 33 25)" fill="#991B1B" stroke="#FDE68A" stroke-width="0.6"/>
         </g>
       </svg>
     </button>
@@ -520,9 +536,7 @@
   ===================================================================== -->
   <div class="w-full overflow-hidden pt-12 pointer-events-none select-none">
     <svg class="w-full h-24 sm:h-32" viewBox="0 0 1200 135" preserveAspectRatio="none">
-      <!-- Top Golden Zari Rod -->
       <rect x="0" y="0" width="1200" height="6" fill="#D4AF37"/>
-      <!-- Hanging Mango Leaves (আমপাতা) -->
       <g fill="#15803D" stroke="#D4AF37" stroke-width="1">
         <path d="M55,6 C40,34 46,56 55,62 C64,56 70,34 55,6 Z"/>
         <path d="M150,6 C135,34 141,56 150,62 C159,56 165,34 150,6 Z"/>
@@ -537,7 +551,6 @@
         <path d="M1050,6 C1035,34 1041,56 1050,62 C1059,56 1065,34 1050,6 Z"/>
         <path d="M1145,6 C1130,34 1136,56 1145,62 C1154,56 1160,34 1145,6 Z"/>
       </g>
-      <!-- Marigold Garlands (গাঁদা ফুল) -->
       <g class="garland-sway">
         <path d="M0,6 Q150,104 300,6" fill="none" stroke="#F59E0B" stroke-width="15" stroke-dasharray="14 6" stroke-linecap="round"/>
         <path d="M0,6 Q150,104 300,6" fill="none" stroke="#EA580C" stroke-width="7" stroke-dasharray="6 14" stroke-linecap="round"/>
@@ -554,23 +567,22 @@
         <path d="M900,6 Q1050,104 1200,6" fill="none" stroke="#F59E0B" stroke-width="15" stroke-dasharray="14 6" stroke-linecap="round"/>
         <path d="M900,6 Q1050,104 1200,6" fill="none" stroke="#EA580C" stroke-width="7" stroke-dasharray="6 14" stroke-linecap="round"/>
       </g>
-      <!-- White Jasmine Tassels & Small Golden Temple Bells -->
       <g>
         <line x1="150" y1="56" x2="150" y2="112" stroke="#FEF3C7" stroke-width="4" stroke-dasharray="5 4"/>
         <path d="M142 124 L150 110 L158 124 Z" fill="#D4AF37" stroke="#FDE68A" stroke-width="1"/>
-        <circle cx="150" cy="127" r="2.8" fill="#A61B29"/>
+        <circle cx="150" cy="127" r="2.8" fill="#991B1B"/>
 
         <line x1="450" y1="56" x2="450" y2="112" stroke="#FEF3C7" stroke-width="4" stroke-dasharray="5 4"/>
         <path d="M442 124 L450 110 L458 124 Z" fill="#D4AF37" stroke="#FDE68A" stroke-width="1"/>
-        <circle cx="450" cy="127" r="2.8" fill="#A61B29"/>
+        <circle cx="450" cy="127" r="2.8" fill="#991B1B"/>
 
         <line x1="750" y1="56" x2="750" y2="112" stroke="#FEF3C7" stroke-width="4" stroke-dasharray="5 4"/>
         <path d="M742 124 L750 110 L758 124 Z" fill="#D4AF37" stroke="#FDE68A" stroke-width="1"/>
-        <circle cx="750" cy="127" r="2.8" fill="#A61B29"/>
+        <circle cx="750" cy="127" r="2.8" fill="#991B1B"/>
 
         <line x1="1050" y1="56" x2="1050" y2="112" stroke="#FEF3C7" stroke-width="4" stroke-dasharray="5 4"/>
         <path d="M1042 124 L1050 110 L1058 124 Z" fill="#D4AF37" stroke="#FDE68A" stroke-width="1"/>
-        <circle cx="1050" cy="127" r="2.8" fill="#A61B29"/>
+        <circle cx="1050" cy="127" r="2.8" fill="#991B1B"/>
       </g>
     </svg>
   </div>
@@ -594,7 +606,7 @@
         </span>
       </div>
 
-      <!-- Royal Alta-Crimson Ribbon -->
+      <!-- Royal Alta-Crimson Ribbon (Without "Bengali Hindu Wedding Invitation") -->
       <div class="my-2">
         <span class="inline-block px-6 py-1.5 rounded-full bg-gradient-to-r from-altaCrimson via-altaBright to-altaCrimson border-2 border-antiqueGold text-goldBright text-sm sm:text-base font-semibold shadow-lg">
           <span class="bn-only">শুভ বিবাহ ও প্রীতিভোজের আমন্ত্রণপত্র • বিয়ের চিঠি</span>
@@ -615,7 +627,7 @@
       <!-- Sanskrit Wedding Vow -->
       <div class="max-w-xl mx-auto jewel-velvet-panel rounded-2xl px-5 py-4 mb-8">
         <p class="text-lg sm:text-2xl font-bold text-goldBright leading-relaxed">
-          “যদিদং হৃদয়ং মম, তদিদং হৃদয়ং তব”
+          “যদিদং হৃদয়ং মম তদিদং হৃদয়ং তব”
         </p>
         <p class="en-only text-xs sm:text-sm font-royalSerif italic text-amber-100/90 mt-1">
           “Yadidam Hridayam Mama, Tadidam Hridayam Tava” — This heart of mine is yours, and that heart of yours is mine.
@@ -635,7 +647,7 @@
           <path d="M22 330 Q18 210 68 155 Q52 235 55 330 Z" fill="#166534" stroke="#86EFAC" stroke-width="1"/>
           <path d="M438 330 Q442 210 392 155 Q408 235 405 330 Z" fill="#166534" stroke="#86EFAC" stroke-width="1"/>
 
-          <!-- GROOM ILLUSTRATION (Left - Shola Topor, Silk Panjabi, Golden Uttariyo & Garland) -->
+          <!-- GROOM ILLUSTRATION (Left - Shola Topor, Dhoti-Panjabi, Uttariyo & Garland) -->
           <g transform="translate(88, 52)">
             <path d="M62 8 L67 24 L57 24 Z" fill="#FFFDF7" stroke="#D4AF37" stroke-width="1.2"/>
             <ellipse cx="62" cy="27" rx="11" ry="4" fill="#FFFDF7" stroke="#D4AF37" stroke-width="1.2"/>
@@ -661,11 +673,11 @@
             <path d="M48 96 Q62 152 76 96" fill="none" stroke="#FFFBEB" stroke-width="3" stroke-dasharray="3 7" stroke-linecap="round"/>
           </g>
 
-          <!-- BRIDE ILLUSTRATION (Right - Red-Gold Benarasi, Mukut, Nath, Chandan Kolka & Paan Pata) -->
+          <!-- BRIDE ILLUSTRATION (Right - Red-Gold Benarasi, Mukut, Nath & Two Green Paan Pata) -->
           <g transform="translate(248, 56)">
             <path d="M62 8 C54 22, 42 34, 36 48 H88 C82 34, 70 22, 62 8 Z" fill="#FFFDF7" stroke="#D4AF37" stroke-width="1.5"/>
             <circle cx="62" cy="28" r="5" fill="#DC2626" stroke="#FDE68A" stroke-width="1"/>
-            <path d="M36 48 C24 72, 22 125, 28 175 H96 C102 125, 100 72, 88 48 Z" fill="#8C111E" stroke="#F59E0B" stroke-width="1.4"/>
+            <path d="M36 48 C24 72, 22 125, 28 175 H96 C102 125, 100 72, 88 48 Z" fill="#7F0917" stroke="#F59E0B" stroke-width="1.4"/>
 
             <path d="M44 52 C44 82, 80 82, 80 52 Z" fill="#F1B88E" stroke="#5C2C16" stroke-width="1.2"/>
             <circle cx="62" cy="57" r="3.2" fill="#DC2626"/>
@@ -674,14 +686,14 @@
             <circle cx="54" cy="64" r="2.2" fill="#1F0903"/>
             <circle cx="70" cy="64" r="2.2" fill="#1F0903"/>
             <circle cx="67" cy="70" r="4.5" stroke="#FDE68A" stroke-width="1.2" fill="none"/>
-            <path d="M57 74 Q62 78 67 74" stroke="#8C111E" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <path d="M57 74 Q62 78 67 74" stroke="#7F0917" stroke-width="1.8" fill="none" stroke-linecap="round"/>
 
             <path d="M38 86 C48 82, 76 82, 86 86 L98 254 H26 L38 86 Z" fill="#B91C1C" stroke="#FDE68A" stroke-width="1.6"/>
             <path d="M40 86 L84 185 L72 192 L36 105 Z" fill="#D97706" stroke="#FDE68A" stroke-width="1"/>
             <line x1="27" y1="244" x2="97" y2="244" stroke="#FDE68A" stroke-width="4"/>
             <path d="M48 86 Q62 108 76 86" stroke="#FDE68A" stroke-width="2.5" fill="none"/>
 
-            <!-- Interactive Paan Pata (Betel Leaves) -->
+            <!-- Interactive Paan Pata (Two Green Betel Leaves) -->
             <path class="paan-left" d="M51 94 C41 82, 41 66, 51 56 C61 66, 61 82, 51 94 Z" fill="#16A34A" stroke="#DCFCE7" stroke-width="1.2"/>
             <path class="paan-right" d="M73 94 C63 82, 63 66, 73 56 C83 66, 83 82, 73 94 Z" fill="#16A34A" stroke="#DCFCE7" stroke-width="1.2"/>
           </g>
@@ -695,7 +707,7 @@
             <circle cx="35" cy="56" r="5" fill="#B91C1C" stroke="#FDE68A" stroke-width="1"/>
           </g>
 
-          <!-- LEFT & RIGHT FLICKERING BRASS PRADIPS (মঙ্গল প্রদীপ) -->
+          <!-- LEFT & RIGHT FLICKERING BRASS PRADIP DIYAS -->
           <g transform="translate(65, 265)">
             <path d="M20 45 L12 65 H28 L20 45 Z" fill="#D4AF37" stroke="#FDE68A" stroke-width="1"/>
             <ellipse cx="20" cy="43" rx="14" ry="4" fill="#F59E0B" stroke="#FDE68A" stroke-width="1"/>
@@ -709,7 +721,7 @@
             <path class="animate-flicker" d="M20 28 C17 33, 18 38, 20 39 C22 38, 23 33, 20 28 Z" fill="#EA580C"/>
           </g>
 
-          <!-- Sacred Conch Shells (শঙ্খ) -->
+          <!-- Sacred Conch Shells (Shankha) -->
           <path d="M125 322 C135 310, 155 312, 162 322 C152 332, 134 332, 125 322 Z" fill="#FFFBEB" stroke="#D4AF37" stroke-width="1.2"/>
           <path d="M335 322 C325 310, 305 312, 298 322 C308 332, 326 332, 335 322 Z" fill="#FFFBEB" stroke="#D4AF37" stroke-width="1.2"/>
 
@@ -717,7 +729,7 @@
             <radialGradient id="haloGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 175) rotate(90) scale(145)">
               <stop stop-color="#FDE68A"/>
               <stop offset="0.6" stop-color="#F59E0B" stop-opacity="0.38"/>
-              <stop offset="1" stop-color="#730D17" stop-opacity="0"/>
+              <stop offset="1" stop-color="#7F0917" stop-opacity="0"/>
             </radialGradient>
           </defs>
         </svg>
@@ -745,8 +757,8 @@
         <path d="M10 16 H128" stroke="url(#divGradL)" stroke-width="1.5"/>
         <path d="M192 16 H310" stroke="url(#divGradR)" stroke-width="1.5"/>
         <path d="M160 4 C166 11, 166 21, 160 28 C154 21, 154 11, 160 4 Z" fill="#FDE68A" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
         <circle cx="160" cy="16" r="3" fill="#F59E0B"/>
         <defs>
           <linearGradient id="divGradL" x1="10" y1="16" x2="128" y2="16" gradientUnits="userSpaceOnUse">
@@ -762,7 +774,7 @@
     </div>
 
     <!-- ===================================================================
-         SECTION 2: INTERACTIVE GANTHCHHORA BANDHON (গাঁটছড়া বাঁধন)
+         SECTION 2: INTERACTIVE GANTHCHHORA BANDHON (গাঁটছড়া বাঁধন)
     =================================================================== -->
     <section class="reveal">
       <div id="ganthchhora-stage" class="max-w-2xl mx-auto rounded-3xl jewel-velvet-panel p-6 sm:p-8 text-center relative overflow-hidden">
@@ -770,30 +782,30 @@
           ॥ সাত জন্মের বন্ধন ॥
         </span>
         <h2 class="text-2xl sm:text-3xl font-bold gold-foil-text mt-1">
-          <span class="bn-only">গাঁটছড়া বাঁধন</span>
+          <span class="bn-only">গাঁটছড়া বাঁধন</span>
           <span class="en-only block text-base sm:text-xl font-royalDisplay text-amber-100 mt-0.5">Ganthchhora — Tying the Sacred Knot</span>
         </h2>
         <p class="text-xs sm:text-sm text-amber-200/85 mt-1 mb-4">
-          <span class="bn-only">বরের উত্তরীয় ও কনের বেনারসি আঁচলে সাত জন্মের গাঁটছড়া বাঁধতে ট্যাপ করুন</span>
+          <span class="bn-only">বরের উত্তরীয় ও কনের বেনারসি আঁচলে সাত জন্মের গাঁটছড়া বাঁধতে ট্যাপ করুন</span>
           <span class="en-only block">Tap to tie the groom’s golden Uttariyo with the bride’s red Benarasi pallu</span>
         </p>
 
         <!-- Interactive SVG: Suman's Uttariyo (সুমন) & Disha's Benarasi Pallu (দিশা) -->
-        <div id="ganthchhora-svg-wrap" class="relative flex justify-center items-center my-2 cursor-pointer select-none" title="ট্যাপ করে গাঁটছড়া বাঁধুন / Tap to tie the knot">
+        <div id="ganthchhora-svg-wrap" class="relative flex justify-center items-center my-2 cursor-pointer select-none" title="ট্যাপ করে গাঁটছড়া বাঁধুন / Tap to tie the knot">
           <svg class="w-full max-w-[380px] h-auto overflow-visible" viewBox="0 0 380 150" fill="none" xmlns="http://www.w3.org/2000/svg">
             <circle class="knot-aura" cx="190" cy="75" r="56" fill="url(#knotAuraGrad)"/>
 
-            <!-- Left Silk Ribbon: Groom's Turmeric-Gold Uttariyo -->
+            <!-- Left Silk Ribbon: Suman's Turmeric-Gold Uttariyo -->
             <g class="silk-left">
               <g class="silk-ambient">
                 <path d="M10 46 Q70 30, 125 60 Q148 72, 162 75 Q148 82, 122 94 Q68 118, 10 100 Z" fill="url(#uttariyoGrad)" stroke="#FDE68A" stroke-width="1.8"/>
                 <path d="M18 58 Q74 44, 145 75" stroke="#FFFBEB" stroke-width="1.2" stroke-dasharray="4 4" opacity="0.8"/>
                 <path d="M18 88 Q74 102, 145 75" stroke="#B45309" stroke-width="1.2" opacity="0.65"/>
-                <text x="58" y="79" fill="#041613" font-size="11.5" font-weight="700" font-family="Noto Serif Bengali, serif">সুমন</text>
+                <text x="58" y="79" fill="#042F2E" font-size="11.5" font-weight="700" font-family="Noto Serif Bengali, serif">সুমন</text>
               </g>
             </g>
 
-            <!-- Right Silk Ribbon: Bride's Alta-Crimson Benarasi Pallu -->
+            <!-- Right Silk Ribbon: Disha's Alta-Crimson Benarasi Pallu -->
             <g class="silk-right">
               <g class="silk-ambient" style="animation-delay: 0.6s;">
                 <path d="M370 46 Q310 30, 255 60 Q232 72, 218 75 Q232 82, 258 94 Q312 118, 370 100 Z" fill="url(#benarasiGrad)" stroke="#FDE68A" stroke-width="1.8"/>
@@ -805,7 +817,7 @@
 
             <!-- Center Sacred Knot (Appears when Tied) -->
             <g class="knot-core">
-              <circle cx="190" cy="75" r="28" fill="#8C111E" stroke="#FDE68A" stroke-width="2.2"/>
+              <circle cx="190" cy="75" r="28" fill="#7F0917" stroke="#FDE68A" stroke-width="2.2"/>
               <circle cx="190" cy="75" r="22" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="3 2"/>
               <path d="M174 75 C174 63, 187 63, 190 75 C193 87, 206 87, 206 75 C206 63, 193 63, 190 75 C187 87, 174 87, 174 75 Z" stroke="#FDE68A" stroke-width="3.2" fill="none" stroke-linecap="round"/>
               <path d="M184 96 L176 122 M196 96 L204 122" stroke="#F59E0B" stroke-width="2.4" stroke-linecap="round"/>
@@ -822,13 +834,13 @@
               </linearGradient>
               <linearGradient id="benarasiGrad" x1="218" y1="45" x2="370" y2="105" gradientUnits="userSpaceOnUse">
                 <stop offset="0%" stop-color="#DC2626"/>
-                <stop offset="55%" stop-color="#A61B29"/>
-                <stop offset="100%" stop-color="#730D17"/>
+                <stop offset="55%" stop-color="#991B1B"/>
+                <stop offset="100%" stop-color="#7F0917"/>
               </linearGradient>
               <radialGradient id="knotAuraGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(190 75) rotate(90) scale(56)">
                 <stop stop-color="#FDE68A" stop-opacity="0.8"/>
                 <stop offset="0.6" stop-color="#F59E0B" stop-opacity="0.28"/>
-                <stop offset="1" stop-color="#051F1B" stop-opacity="0"/>
+                <stop offset="1" stop-color="#042F2E" stop-opacity="0"/>
               </radialGradient>
             </defs>
           </svg>
@@ -836,7 +848,7 @@
 
         <button type="button" id="ganthchhora-btn" class="mt-2 inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-antiqueGold via-goldBright to-marigold text-peacockDark font-extrabold text-xs sm:text-sm shadow-lg hover:scale-105 active:scale-95 transition cursor-pointer">
           <span>🎗️</span>
-          <span id="ganthchhora-btn-label">গাঁটছড়া বাঁধুন • Tie the Sacred Knot</span>
+          <span id="ganthchhora-btn-label">গাঁটছড়া বাঁধুন • Tie the Sacred Knot</span>
         </button>
         <p id="ganthchhora-msg" class="mt-2.5 text-xs text-amber-200/85 min-h-[18px]">
           “চিরমিলনের মেলবন্ধনে শুভ পরিণয় সূত্রে আবদ্ধ হতে চলেছে...”
@@ -850,8 +862,8 @@
         <path d="M10 16 H128" stroke="url(#divGradL)" stroke-width="1.5"/>
         <path d="M192 16 H310" stroke="url(#divGradR)" stroke-width="1.5"/>
         <path d="M160 4 C166 11, 166 21, 160 28 C154 21, 154 11, 160 4 Z" fill="#FDE68A" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
         <circle cx="160" cy="16" r="3" fill="#F59E0B"/>
       </svg>
     </div>
@@ -875,7 +887,6 @@
         <div class="benarasi-parchment-card text-peacockDark rounded-3xl overflow-hidden text-center relative">
           <div class="zari-ribbon"></div>
           <div class="p-6 sm:p-8 relative">
-            <!-- Corner Gold Flourishes -->
             <div class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-altaCrimson/60 rounded-tl-md pointer-events-none"></div>
             <div class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-altaCrimson/60 rounded-tr-md pointer-events-none"></div>
             <div class="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-altaCrimson/60 rounded-bl-md pointer-events-none"></div>
@@ -884,10 +895,10 @@
             <!-- Topor Emblem -->
             <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-peacockRich/10 border-2 border-antiqueGold flex items-center justify-center shadow-inner">
               <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none">
-                <path d="M32 6 L36 18 H28 Z" fill="#FFFDF7" stroke="#8C111E" stroke-width="1.5"/>
-                <ellipse cx="32" cy="22" rx="10" ry="3.5" fill="#FFFDF7" stroke="#8C111E" stroke-width="1.5"/>
-                <ellipse cx="32" cy="29" rx="15" ry="4.5" fill="#FFFDF7" stroke="#8C111E" stroke-width="1.5"/>
-                <path d="M14 38 C14 31, 50 31, 50 38 L52 46 C36 42, 28 42, 12 46 Z" fill="#FFFDF7" stroke="#8C111E" stroke-width="1.8"/>
+                <path d="M32 6 L36 18 H28 Z" fill="#FFFDF7" stroke="#7F0917" stroke-width="1.5"/>
+                <ellipse cx="32" cy="22" rx="10" ry="3.5" fill="#FFFDF7" stroke="#7F0917" stroke-width="1.5"/>
+                <ellipse cx="32" cy="29" rx="15" ry="4.5" fill="#FFFDF7" stroke="#7F0917" stroke-width="1.5"/>
+                <path d="M14 38 C14 31, 50 31, 50 38 L52 46 C36 42, 28 42, 12 46 Z" fill="#FFFDF7" stroke="#7F0917" stroke-width="1.8"/>
                 <circle cx="15" cy="54" r="3.5" fill="#D97706"/>
                 <circle cx="49" cy="54" r="3.5" fill="#D97706"/>
               </svg>
@@ -899,7 +910,7 @@
             </span>
 
             <h3 class="text-2xl sm:text-3xl font-extrabold text-altaCrimson mt-1">
-              <span class="bn-only">কল্যাণীয় সুমন ঘোষ</span>
+              <span class="bn-only">কল্যাণীয় সুমন ঘোষ</span>
               <span class="en-only block font-royalDisplay text-xl sm:text-2xl text-peacockRich mt-1">Suman Ghosh</span>
             </h3>
 
@@ -939,7 +950,6 @@
         <div class="benarasi-parchment-card text-peacockDark rounded-3xl overflow-hidden text-center relative">
           <div class="zari-ribbon"></div>
           <div class="p-6 sm:p-8 relative">
-            <!-- Corner Gold Flourishes -->
             <div class="absolute top-3 left-3 w-6 h-6 border-t-2 border-l-2 border-altaCrimson/60 rounded-tl-md pointer-events-none"></div>
             <div class="absolute top-3 right-3 w-6 h-6 border-t-2 border-r-2 border-altaCrimson/60 rounded-tr-md pointer-events-none"></div>
             <div class="absolute bottom-3 left-3 w-6 h-6 border-b-2 border-l-2 border-altaCrimson/60 rounded-bl-md pointer-events-none"></div>
@@ -948,9 +958,9 @@
             <!-- Bridal Mukut Emblem -->
             <div class="w-16 h-16 mx-auto mb-3 rounded-full bg-altaCrimson/10 border-2 border-antiqueGold flex items-center justify-center shadow-inner">
               <svg class="w-10 h-10" viewBox="0 0 64 64" fill="none">
-                <path d="M32 10 C22 22, 14 32, 10 44 H54 C50 32, 42 22, 32 10 Z" fill="#FFFDF7" stroke="#8C111E" stroke-width="1.8"/>
+                <path d="M32 10 C22 22, 14 32, 10 44 H54 C50 32, 42 22, 32 10 Z" fill="#FFFDF7" stroke="#7F0917" stroke-width="1.8"/>
                 <circle cx="32" cy="28" r="5" fill="#DC2626" stroke="#D4AF37" stroke-width="1.5"/>
-                <path d="M12 44 H52 V50 H12 Z" fill="#D97706" stroke="#8C111E" stroke-width="1.2"/>
+                <path d="M12 44 H52 V50 H12 Z" fill="#D97706" stroke="#7F0917" stroke-width="1.2"/>
               </svg>
             </div>
 
@@ -960,7 +970,7 @@
             </span>
 
             <h3 class="text-2xl sm:text-3xl font-extrabold text-altaCrimson mt-1">
-              <span class="bn-only">কল্যাণীয়া দিশা ব্যানার্জী</span>
+              <span class="bn-only">কল্যাণীয়া দিশা ব্যানার্জী</span>
               <span class="en-only block font-royalDisplay text-xl sm:text-2xl text-peacockRich mt-1">Disha Banerjee</span>
             </h3>
 
@@ -1000,8 +1010,8 @@
         <path d="M10 16 H128" stroke="url(#divGradL)" stroke-width="1.5"/>
         <path d="M192 16 H310" stroke="url(#divGradR)" stroke-width="1.5"/>
         <path d="M160 4 C166 11, 166 21, 160 28 C154 21, 154 11, 160 4 Z" fill="#FDE68A" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
         <circle cx="160" cy="16" r="3" fill="#F59E0B"/>
       </svg>
     </div>
@@ -1070,7 +1080,7 @@
           </p>
         </div>
 
-        <!-- Event 2: Pritibhoj & Phulshojya (Main Reception) -->
+        <!-- Event 2: Pritibhoj & Phulshojya (Main Invitation / Groom's Reception) -->
         <div class="crimson-velvet-panel rounded-3xl p-6 sm:p-8 text-center relative overflow-hidden ring-2 ring-marigold/60">
           <div class="inline-block px-3.5 py-0.5 rounded-full bg-gradient-to-r from-marigold to-goldBright text-peacockDark text-[11px] font-extrabold uppercase tracking-wider mb-3 shadow">
             <span class="bn-only">প্রধান আমন্ত্রণ</span>
@@ -1089,7 +1099,7 @@
           </p>
           <div class="mt-4 pt-3 border-t border-antiqueGold/40 text-sm text-amber-100">
             <p class="font-semibold text-goldBright">
-              <span class="bn-only">আপ্যায়ণ স্থান :</span>
+              <span class="bn-only">আপ্যায়ন স্থান :</span>
               <span class="en-only">Reception Venue:</span>
             </p>
             <p class="mt-0.5">
@@ -1107,7 +1117,7 @@
             মাঘ ১৪৩৩ বঙ্গাব্দ
           </span>
           <h3 class="text-xl sm:text-2xl font-bold gold-foil-text font-royalDisplay tracking-wide">
-            January 2027 • জানুয়ারী ২০২৭
+            January 2027 • জানুয়ারী ২০২৭
           </h3>
           <p class="text-xs text-amber-200/85 mt-0.5">
             <span class="bn-only">বিবাহ ও প্রীতিভোজের শুভ তারিখ</span>
@@ -1174,7 +1184,7 @@
 
           <div class="py-2 rounded-xl bg-peacockDark/60 border border-antiqueGold/15">30</div>
 
-          <!-- 31 JAN (SUNDAY): MAIN RECEPTION & INVITATION DAY (প্রীতিভোজ ও ফুলশয্যা) -->
+          <!-- 31 JAN (SUNDAY): MAIN RECEPTION & INVITATION DAY (প্রীতিভোজ) -->
           <div class="cal-reception-day relative py-1.5 rounded-xl bg-gradient-to-b from-goldBright via-marigold to-haldiSaffron border-2 border-white text-peacockDark font-extrabold flex flex-col items-center justify-center scale-105 z-10" title="31 Jan 2027 (Sun): প্রীতিভোজ ও ফুলশয্যা (Main Reception & Invitation Day)">
             <span class="absolute -top-2 -right-1.5 text-xs drop-shadow">★</span>
             <span class="text-sm sm:text-base leading-none">31</span>
@@ -1206,7 +1216,7 @@
             <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
           </svg>
-          <span>আপ্যায়ণ স্থানের মানচিত্র (কৈকালা স্টেশন রোড) • View Location Map</span>
+          <span>আপ্যায়ন স্থানের মানচিত্র (কৈকালা স্টেশন রোড) • View Location Map</span>
         </a>
 
         <button onclick="downloadICS()" class="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-altaCrimson hover:bg-altaBright border-2 border-antiqueGold text-goldBright font-bold text-sm sm:text-base shadow-lg transition cursor-pointer">
@@ -1224,14 +1234,14 @@
         <path d="M10 16 H128" stroke="url(#divGradL)" stroke-width="1.5"/>
         <path d="M192 16 H310" stroke="url(#divGradR)" stroke-width="1.5"/>
         <path d="M160 4 C166 11, 166 21, 160 28 C154 21, 154 11, 160 4 Z" fill="#FDE68A" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
         <circle cx="160" cy="16" r="3" fill="#F59E0B"/>
       </svg>
     </div>
 
     <!-- ===================================================================
-         SECTION 5: FORMAL POETIC INVITATION LETTER (সবিনয় নিবেদন)
+         SECTION 5: FORMAL POETIC INVITATION LETTER (সবিনয় নিবেদন)
     =================================================================== -->
     <section class="reveal">
       <div class="benarasi-parchment-card text-peacockDark rounded-3xl overflow-hidden relative">
@@ -1240,12 +1250,12 @@
           <!-- Sacred Invocation Header -->
           <div class="text-center mb-5">
             <p class="text-altaCrimson font-bold text-base sm:text-lg">॥ শ্রীশ্রীপ্রজাপতয়ে নমঃ ॥</p>
-            <p class="text-peacockRich font-semibold text-sm sm:text-base mt-0.5">যদিদং হৃদয়ং মম, তদিদং হৃদয়ং তব</p>
+            <p class="text-peacockRich font-semibold text-sm sm:text-base mt-0.5">যদিদং হৃদয়ং মম, তদিদং হৃদয়ং তব</p>
           </div>
 
           <div class="max-w-2xl mx-auto space-y-4 text-stone-800 text-base sm:text-lg leading-relaxed">
             <p class="font-bold text-altaCrimson">
-              <span class="bn-only">সবিনয় নিবেদন,<br/>মহাশয় / মহাশয়া,</span>
+              <span class="bn-only">সবিনয় নিবেদন,<br/>মহাশয় / মহাশয়া,</span>
               <span class="en-only block text-sm font-royalSerif text-stone-600 mt-1">Humble Invitation • Dear Sir / Madam,</span>
             </p>
 
@@ -1302,14 +1312,14 @@
         <path d="M10 16 H128" stroke="url(#divGradL)" stroke-width="1.5"/>
         <path d="M192 16 H310" stroke="url(#divGradR)" stroke-width="1.5"/>
         <path d="M160 4 C166 11, 166 21, 160 28 C154 21, 154 11, 160 4 Z" fill="#FDE68A" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
-        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#A61B29" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C148 8, 140 12, 134 16 C140 20, 148 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
+        <path d="M160 16 C172 8, 180 12, 186 16 C180 20, 172 24, 160 16 Z" fill="#991B1B" stroke="#D4AF37" stroke-width="1"/>
         <circle cx="160" cy="16" r="3" fill="#F59E0B"/>
       </svg>
     </div>
 
     <!-- ===================================================================
-         SECTION 6: BLESSING WALL & DIRECT WHATSAPP RSVP (+91 8972131216)
+         SECTION 6: BLESSING WALL & DEDUPLICATED WHATSAPP RSVP (+91 8972131216)
     =================================================================== -->
     <section class="reveal space-y-6">
       <div class="text-center">
@@ -1362,17 +1372,7 @@
         </div>
 
         <!-- Displayed Blessings List -->
-        <div id="blessings-list" class="mt-6 pt-5 border-t border-antiqueGold/35 space-y-3 max-h-64 overflow-y-auto pr-1">
-          <div class="p-3.5 rounded-2xl bg-peacockDark/80 border border-antiqueGold/40">
-            <div class="flex items-center justify-between text-xs text-goldBright font-semibold mb-1">
-              <span>ঘোষ ও ব্যানার্জী পরিবার (Family Blessings)</span>
-              <span class="px-2 py-0.5 rounded-full bg-antiqueGold/20 text-[10px]">শুভ বিবাহ</span>
-            </div>
-            <p class="text-xs sm:text-sm text-amber-100/95">
-              “সুমন ও দিশার আগামী জীবন সুখ, শান্তি ও ভালোবাসায় ভরে উঠুক। শুভ বিবাহ!”
-            </p>
-          </div>
-        </div>
+        <div id="blessings-list" class="mt-6 pt-5 border-t border-antiqueGold/35 space-y-3 max-h-64 overflow-y-auto pr-1"></div>
       </div>
     </section>
 
@@ -1393,7 +1393,7 @@
   </main>
 
   <!-- =====================================================================
-       JAVASCRIPT: MARIGOLD/JASMINE/SHIULI PETALS, HTML5 AUDIO (0:36 LOOP),
+       JAVASCRIPT: MARIGOLD/JASMINE/SHIULI PETALS, HTML5 AUDIO (1:12 LOOP),
        INTERACTIVE ANIMATIONS, COUNTDOWN, LANGUAGE, .ICS, & WHATSAPP RSVP
   ===================================================================== -->
   <script>
@@ -1577,11 +1577,11 @@
     function toggleGanthchhora() {
       const isTied = ganthchhoraStage.classList.toggle('ganthchhora-tied');
       if (isTied) {
-        ganthchhoraBtnLabel.textContent = '✨ সাত জন্মের গাঁটছড়া সম্পন্ন! • Sacred Knot Tied';
-        ganthchhoraMsg.textContent = '“দিলে সাত জন্মের গাঁটছড়া জুড়ে...” — সুমন ও দিশার চিরন্তন বন্ধন 🙏';
+        ganthchhoraBtnLabel.textContent = '✨ সাত জন্মের গাঁটছড়া সম্পন্ন! • Sacred Knot Tied';
+        ganthchhoraMsg.textContent = '“দিলে সাত জন্মের গাঁটছড়া জুড়ে...” — সুমন ও দিশার চিরন্তন বন্ধন 🙏';
         ganthchhoraMsg.classList.add('text-goldBright', 'font-semibold');
       } else {
-        ganthchhoraBtnLabel.textContent = 'গাঁটছড়া বাঁধুন • Tie the Sacred Knot';
+        ganthchhoraBtnLabel.textContent = 'গাঁটছড়া বাঁধুন • Tie the Sacred Knot';
         ganthchhoraMsg.textContent = '“চিরমিলনের মেলবন্ধনে শুভ পরিণয় সূত্রে আবদ্ধ হতে চলেছে...”';
         ganthchhoraMsg.classList.remove('text-goldBright', 'font-semibold');
       }
@@ -1590,7 +1590,7 @@
     ganthchhoraSvgWrap.addEventListener('click', toggleGanthchhora);
 
     /* ---------------------------------------------------------------------
-       2. HTML5 WEDDING AUDIO PLAYER ("এভাবে গল্প হোক — বিবাহ ডায়েরিজ")
+       3. HTML5 WEDDING AUDIO PLAYER ("এভাবে গল্প হোক — বিবাহ ডায়েরিজ")
           Starts & Loops seamlessly from 72 seconds + Minimal Enlarged Pill
     --------------------------------------------------------------------- */
     const START_SECONDS = 72;
@@ -1709,10 +1709,14 @@
     });
 
     /* ---------------------------------------------------------------------
-       3. ROYAL CURTAIN ENTRANCE HANDLER
+       4. ROYAL CURTAIN ENTRANCE HANDLER
     --------------------------------------------------------------------- */
     document.getElementById('open-invite-btn').addEventListener('click', () => {
       const curtain = document.getElementById('royal-curtain');
+      window.scrollTo(0, 0);
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+      document.body.style.overflow = '';
       curtain.classList.add('opened');
       startAudioFromTimestamp();
       setTimeout(() => {
@@ -1798,7 +1802,7 @@
     }
 
     /* ---------------------------------------------------------------------
-       8. INTERACTIVE BLESSINGS WALL & DIRECT WHATSAPP RSVP (+91 8972131216)
+       8. INTERACTIVE BLESSINGS WALL & DEDUPLICATED WHATSAPP RSVP (+91 8972131216)
     --------------------------------------------------------------------- */
     const blessingForm = document.getElementById('blessing-form');
     const blessingsList = document.getElementById('blessings-list');
@@ -1806,6 +1810,20 @@
     const STORAGE_KEY = 'suman_disha_blessings_v1';
     const postedBlessingKeys = new Set();
     let toastTimer = null;
+
+    function initDefaultBlessingCard() {
+      blessingsList.innerHTML = `
+        <div class="p-3.5 rounded-2xl bg-peacockDark/80 border border-antiqueGold/40">
+          <div class="flex items-center justify-between text-xs text-goldBright font-semibold mb-1">
+            <span>ঘোষ ও ব্যানার্জী পরিবার (Family Blessings)</span>
+            <span class="px-2 py-0.5 rounded-full bg-antiqueGold/20 text-[10px]">শুভ বিবাহ</span>
+          </div>
+          <p class="text-xs sm:text-sm text-amber-100/95">
+            “সুমন ও দিশার আগামী জীবন সুখ, শান্তি ও ভালোবাসায় ভরে উঠুক। শুভ বিবাহ!”
+          </p>
+        </div>
+      `;
+    }
 
     function showBlessingToast(msg, duration = 4000) {
       blessingToast.textContent = msg;
@@ -1827,6 +1845,8 @@
     }
 
     function renderSavedBlessings() {
+      initDefaultBlessingCard();
+      postedBlessingKeys.clear();
       try {
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
         saved.forEach(item => {
@@ -1921,10 +1941,81 @@
       window.open(waUrl, '_blank', 'noopener,noreferrer');
     });
 
-    renderSavedBlessings();
+    /* ---------------------------------------------------------------------
+       9. FULL PAGE RESET & SCROLL-TO-TOP ON RELOAD / BFCACHE RESTORE
+    --------------------------------------------------------------------- */
+    function resetPageState() {
+      if ('scrollRestoration' in history) {
+        history.scrollRestoration = 'manual';
+      }
+      if (window.location.hash) {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+
+      // (a) Force scroll position strictly to top (0, 0)
+      window.scrollTo(0, 0);
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+
+      // (b) Lock page scrolling while the opening curtain is closed
+      document.body.style.overflow = 'hidden';
+
+      // (c) Reset opening royal curtain to visible
+      const curtain = document.getElementById('royal-curtain');
+      curtain.style.display = 'flex';
+      curtain.classList.remove('opened');
+      curtain.scrollTop = 0;
+
+      // (d) Pause background audio, reset currentTime = 72, stop vinyl spin, and collapse pill
+      try {
+        bgAudio.pause();
+        bgAudio.currentTime = START_SECONDS;
+      } catch (e) {}
+      updateMusicUI();
+      collapseMusicPill();
+
+      // (e) Reset language switcher to 'both' (বাংলা + EN)
+      setLanguage('both');
+
+      // (f) Reset both interactive animations (Shubho Drishti & Ganthchhora)
+      shubhoStage.classList.remove('shubho-revealed');
+      shubhoBtnLabel.textContent = 'পান পাতা সরান • Reveal Shubho Drishti';
+
+      ganthchhoraStage.classList.remove('ganthchhora-tied');
+      ganthchhoraBtnLabel.textContent = 'গাঁটছড়া বাঁধুন • Tie the Sacred Knot';
+      ganthchhoraMsg.textContent = '“চিরমিলনের মেলবন্ধনে শুভ পরিণয় সূত্রে আবদ্ধ হতে চলেছে...”';
+      ganthchhoraMsg.classList.remove('text-goldBright', 'font-semibold');
+
+      // (g) Reset Blessing Wall form fields and hide confirmation toast
+      blessingForm.reset();
+      blessingToast.classList.add('hidden');
+      if (toastTimer) clearTimeout(toastTimer);
+      renderSavedBlessings();
+
+      // Reset scroll reveal states below the fold
+      document.querySelectorAll('.reveal').forEach((el, idx) => {
+        if (idx > 0) el.classList.remove('visible');
+      });
+    }
+
+    window.addEventListener('beforeunload', () => {
+      window.scrollTo(0, 0);
+    });
+
+    window.addEventListener('DOMContentLoaded', resetPageState);
+    window.addEventListener('load', () => {
+      resetPageState();
+      setTimeout(() => window.scrollTo(0, 0), 30);
+    });
+    window.addEventListener('pageshow', (event) => {
+      resetPageState();
+      if (event.persisted) {
+        setTimeout(() => window.scrollTo(0, 0), 30);
+      }
+    });
 
     /* ---------------------------------------------------------------------
-       9. SCROLL REVEAL OBSERVER
+       10. SCROLL REVEAL OBSERVER
     --------------------------------------------------------------------- */
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
